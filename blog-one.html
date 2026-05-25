@@ -1,0 +1,468 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Demystified</title>
+  </head>
+  <body>
+    <h1>Jude Estrada</h1>
+    <article>
+      <header>
+        <nav>
+          <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="blog-one.html">CSS</a></li>
+            <li><a href="blog-two.html">JavaScript</a></li>
+            <li><a href="blog-three.html ">Frame Works</a></li>
+          </ul>
+        </nav>
+        <h2>
+          CSS Demystified: The Complete Beginner’s Guide to Styling Websites
+        </h2>
+        <p>Published by: <strong>Jude Estrada</strong></p>
+        <p>Reading Time: 10 minutess</p>
+
+        <h2>Complete Beginner’s Guide to Styling Websites</h2>
+        <p>Published by: <strong>Jude Estrada</strong></p>
+        <p>Reading Time: 10 minutess</p>
+      </header>
+      <p>
+        <strong>Welcome, </strong><em>future web designer!</em> If you've ever
+        looked at a plain, black-and-white HTML page and wished you could add
+        color, move things around, or make it look professional, you are jin the
+        right place. HTML is the structure of a house (walls, floors, doors).
+        CSS (Cascading Style Sheet) is the interior design (paint, furniture,
+        curtains). By the end of this post, you will understand how to read,
+        write, and think like a CSS developer
+      </p>
+      <ol>
+        <li>
+          <section>
+            <h3>What exactly is CSS?</h3>
+            <p>
+              <strong>CSS stands for </strong
+              ><em>Cascading Style Sheets.</em> It is the language used to style
+              and design websites. a language that tells the web browser. <br />
+              "Hey, I want that paragraph to be blue, that header to be huge,
+              and that image to sit on the right side."
+              <br />
+              It works using a simple set of rules.
+            </p>
+          </section>
+        </li>
+        <!-- End of Meaning -->
+        <li>
+          <section>
+            <h3>The 3 Ways to Add CSS (and Which One to Use)</h3>
+            <p>
+              Before you write a single style, you need to know where to put it.
+              There are three methods:
+            </p>
+            <ul>
+              <li>
+                <h3>
+                  Method 1:
+                  <a
+                    href="https://www.w3schools.com/html/html_css.asp"
+                    target="_blank"
+                    >Inline CSS </a
+                  >(Not recommended for beginners)
+                </h3>
+                <p>You write the style directly inside the HTML tag.</p>
+                <p></p>
+                <p>style="color: red" This text is red.</p>
+                <p>Good for Testing</p>
+                <p>Bad for real websites (it gets messy fast)</p>
+              </li>
+              <li>
+                <h3>
+                  Method 2:
+                  <a
+                    href="https://www.w3schools.com/html/html_css.asp"
+                    target="_blank"
+                    >Internal CSS
+                  </a>
+                  (Good for learning)
+                </h3>
+                <p>
+                  You write CSS inside a style tag in the head of your HTML
+                  file.
+                </p>
+                <p>head style p { color: red; } style head</p>
+                <p>Great for one-page projects or tutorials.</p>
+              </li>
+              <li>
+                <h3>
+                  Method 3:
+                  <a
+                    href="https://www.w3schools.com/html/html_css.asp"
+                    target="_blank"
+                    >External CSS
+                  </a>
+                  (The Professional Way)
+                </h3>
+                <p>
+                  You write CSS in a separate file (e.g., style.css) and link it
+                  to your HTML
+                </p>
+                <p>head link rel="stylesheet" href="style.css" head</p>
+                <p>
+                  Best for real websites. You can reuse the same styles on 100
+                  pages.
+                </p>
+                <p>
+                  Begginer Tips: Start with internal CSS to learn, but swithch
+                  to External CSS as soon as you build a multi-page site.
+                </p>
+              </li>
+            </ul>
+          </section>
+        </li>
+        <!-- End of 3 methods -->
+        <li>
+          <section>
+            <h3>The Golden Rule: Syntax</h3>
+            <p>Every peice of CSS looks the same. it has three parts:</p>
+            <ol>
+              <li>
+                <a
+                  href="https://www.w3schools.com/cssref/css_selectors.php"
+                  target="_blank"
+                  >Selector</a
+                >
+                (Who gets styled?)
+                <p>selector { property: value; }</p>
+              </li>
+              <li>
+                <a
+                  href="https://www.w3schools.com/cssref/index.php"
+                  target="_blank"
+                  >Property</a
+                >(What do you want to change?)
+                <p>h1 { color: blue; font-size: 32px; }</p>
+              </li>
+              <li>
+                <a
+                  href="https://www.w3schools.com/cssref/css_default_values.php"
+                  target="_blank"
+                  >Values</a
+                >
+                (What should it change to?)
+              </li>
+            </ol>
+          </section>
+        </li>
+        <!-- End of Golden rules -->
+        <li>
+          <section>
+            <h3>
+              The Most Important
+              <a
+                href="https://www.w3schools.com/cssref/css_selectors.php"
+                target="_blank"
+                >Selectors</a
+              >
+              (Who to Target)
+            </h3>
+            <p>
+              You need a way to pick specific elements. Here are the three main
+              selectors every beginner must know:
+            </p>
+            <table border="2">
+              <thead>
+                <tr>
+                  <th>Selector</th>
+                  <th>Example</th>
+                  <th>What it means</th>
+                </tr>
+                <tr>
+                  <td>
+                    <a
+                      href="https://www.w3schools.com/html/html_form_elements.asp"
+                      target="_blank"
+                      >Elements</a
+                    >
+                  </td>
+                  <td>p{}</td>
+                  <td>Selects every paragraph on the page.</td>
+                </tr>
+                <tr>
+                  <td>
+                    <a
+                      href="https://www.w3schools.com/html/html_classes.asp"
+                      target="_blank"
+                      >Class</a
+                    >
+                  </td>
+                  <td>.highlight { }</td>
+                  <td>
+                    Selects only elements with class="highlight". (Most useful!)
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    <a
+                      href="https://www.w3schools.com/html/html_id.asp"
+                      target="_blank"
+                      >ID</a
+                    >
+                  </td>
+                  <td>#header { }</td>
+                  <td>
+                    Selects the one element with id="header". (Use rarely).
+                  </td>
+                </tr>
+              </thead>
+            </table>
+            <p>The "Class" is your best friend</p>
+            <p>in HTML, you can add a class to anything:</p>
+            <p>
+              p class="warning" Be careful! <br />
+              p class="success" You did it!
+            </p>
+            <h4>In CSS, you target that class with a dot (.)</h4>
+            <p>
+              .warning { background-color: yellow; color: black; } <br />
+              .success { background-color: green; color: white; }
+            </p>
+          </section>
+        </li>
+        <!-- End of Selector -->
+        <li>
+          <section>
+            <h3>
+              The
+              <a
+                href="https://www.w3schools.com/css/css_boxmodel.asp"
+                target="_blank"
+                >Box Model</a
+              >
+              (The Most Confusing, Most Important Concept)
+            </h3>
+            <p>
+              Everything in CSS is a box. Every image, every paragraph, every
+              button.
+            </p>
+            <p>Every box has 4 layers:</p>
+            <ol>
+              <li>Content: The text or image inside.</li>
+              <li>Padding: Space inside the box, around the content.</li>
+              <li>Border: A line arond the padding.</li>
+              <li>
+                Margin: space outside the box, pushing other elements away.
+              </li>
+            </ol>
+            <h4>Visualize it: You are wearing a t-shirt.</h4>
+            <ul>
+              <li>Content: Your Body.</li>
+              <li>Padding: The fabric thichness</li>
+              <li>Border: The ouline of the shirt.</li>
+              <li>Margin: The empty space between you and your friend.</li>
+            </ul>
+          </section>
+        </li>
+        <!-- End of Box Model -->
+        <li>
+          <h3>
+            Essential
+            <a
+              href="https://www.w3schools.com/cssref/css3_pr_all.php"
+              target="_blank"
+              >CSS Properties</a
+            >
+            for Beginner’s
+          </h3>
+          <p>
+            You Don't need to memorize 200 properties. Master these 15 first:
+          </p>
+          <h4>
+            <a href="https://www.w3schools.com/css/css_font.asp" target="_blank"
+              >Text and Fonts</a
+            >
+          </h4>
+          <ul>
+            <li>color : Text color ( red, rgb 0,0,255)</li>
+            <li>font-size: Size (16px, 1.5rem)</li>
+            <li>font-family: Font style (Arial, sans-serif)</li>
+            <li>text-align:Alignment ( center)</li>
+          </ul>
+          <h4>
+            <a
+              href="https://www.w3schools.com/css/css_background.asp"
+              target="_blank"
+              >Backgrounds</a
+            >
+            and
+            <a
+              href="https://www.w3schools.com/css/css_border.asp"
+              target="_blank"
+              >Borders</a
+            >
+          </h4>
+          <ul>
+            <li>background-color:(blue); Background color of a box</li>
+            <li>border:(1px solid gray); Creates a border</li>
+          </ul>
+          <h4>Layout (The Big Two)</h4>
+          <ul>
+            <li>
+              <a
+                href="https://www.w3schools.com/cssref/pr_class_display.php"
+                target="_blank"
+                >Display</a
+              >
+              How an element behaves (block,inline,flex)
+            </li>
+            <li>
+              <a
+                href="https://www.w3schools.com/css/css_margin.asp"
+                target="_blank"
+                >Margin</a
+              >
+              &
+              <a
+                href="https://www.w3schools.com/css/css_padding.asp"
+                target="_blank"
+                >Padding</a
+              >
+              Space management (See Box Model)
+            </li>
+          </ul>
+        </li>
+        <!-- End of CSS Properties -->
+        <li>
+          <h3>
+            <a
+              href="https://www.w3schools.com/htmlcss/htmlcss_cascade_inheritance.asp"
+              target="_blank"
+              >The Cascade</a
+            >
+            &
+            <a
+              href="https://www.w3schools.com/css/css_specificity.asp"
+              target="_blank"
+              >Specificity</a
+            >
+            (Why is my CSS not working?)
+          </h3>
+          <p>
+            CSS stands for Cascading Style Sheet. "Cascade" means: if two rules
+            conflict, the last one wins.
+          </p>
+          <h4>Scenario</h4>
+          p { color: red; } <br />
+          p { color: blue; }
+          <p>
+            <strong>Result: </strong> The Paragraph will be blue (the last one
+            read).
+          </p>
+          <h4>Specificity (The Tie-Breaker):</h4>
+          <ul>
+            <li>
+              Weakest:
+              <a
+                href="https://www.w3schools.com/cssref/sel_element.php"
+                target="_blank"
+                >Element Selector</a
+              >(p)
+            </li>
+            <li>
+              Medium:
+              <a
+                href="https://www.w3schools.com/cssref/sel_class.php"
+                target="_blank"
+                >Class Selector</a
+              >
+              (.warning)
+            </li>
+            <li>
+              Strongest:
+              <a
+                href="https://www.w3schools.com/cssref/sel_id.php"
+                target="_blank"
+                >ID Selector</a
+              >
+              (#main)
+            </li>
+          </ul>
+          <p>
+            p { color: red; } /* Less specific */ <br />
+            .warning { color: blue; } /* More specific - This wins! */
+          </p>
+          <p>
+            <strong>Begginner Tip:</strong> If your style isn't working,m check
+            the cascade order and specificity before panicking.
+          </p>
+        </li>
+        <li>
+          <h4>Where to Go Next? (The 3 Pillars)</h4>
+          <p>
+            Once you Master the basics above, learn these three layout systems
+            in order:
+          </p>
+          <ul>
+            <li>
+              <a
+                href="https://www.w3schools.com/css/css3_flexbox.asp"
+                target="_blank"
+                >Flexbox</a
+              >
+              For arranging items in a row or column (e.g.,
+              <a
+                href="https://www.w3schools.com/css/css_navbar.asp"
+                target="_blank"
+                >navbar</a
+              >,<a
+                href="https://www.w3schools.com/howto/howto_css_column_cards.asp"
+                target="_blank"
+                >Cards</a
+              >
+              side-by-side).
+            </li>
+            <li>
+              <a
+                href="https://www.w3schools.com/css/css_grid.asp"
+                target="_blank"
+                >Grid</a
+              >
+              For complex 2D layouts (e.g., full website templates).
+            </li>
+
+            <li>
+              <a href="https://www.w3schools.com/css/css_rwd_intro.asp"
+                >Responsive
+              </a>
+              Design (
+              <a
+                href="https://www.w3schools.com/css/css3_mediaqueries.asp"
+                target="_blank"
+                >Media Querie</a
+              >
+              ) Making our site look good on phones, tablets, and desktops
+            </li>
+          </ul>
+        </li>
+      </ol>
+    </article>
+    <aside>
+      <h4>Related posts</h4>
+      <ul>
+        <li>
+          <h4>What is <a href="index.html">HTML?</a></h4>
+          <p>Jude Estrada</p>
+        </li>
+        <li>
+          <h4>What is <a href="blog-two.html"> Javascript?</a></h4>
+          <p>Jude Estrada</p>
+        </li>
+        <li>
+          <h4>What is a <a href="blog-three.html">Web Framework?</a></h4>
+          <p>Jude Estrada</p>
+        </li>
+      </ul>
+    </aside>
+
+    <footer>Copyright &copy; 2026 by Jude All Rights Reserved.</footer>
+  </body>
+</html>
